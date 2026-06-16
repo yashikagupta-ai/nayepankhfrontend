@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply bg-cream-100 text-charcoal font-sans antialiased selection:bg-mint-500 selection:text-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-cream-100;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-cream-300 rounded-full hover:bg-mint-400 transition-colors duration-300;
+}
+
+/* Heart Layout Custom styles */
+.heart-glow {
+  box-shadow: 0 0 40px rgba(0, 161, 155, 0.15);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #00A19B 0%, #005f5b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
